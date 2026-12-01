@@ -40,6 +40,4 @@ flowchart LR
 - **Fehlgeschlagene Lösungen sind Lernraum:** Der nicht funktionierende erste Ansatz hat den Weg zur robusten Lösung geebnet
 - **Automatisierung in kleinen Schritten:** Ein simpler E-Mail-Workflow schafft Vertrauen für größere Automatisierung
 
-## Screenshots
 
-*Anonymisierte Screenshots folgen.*
