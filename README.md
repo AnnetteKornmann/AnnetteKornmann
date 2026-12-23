@@ -4,7 +4,7 @@
 
 Willkommen in meinem Portfolio! Hier dokumentiere ich wie ich aus einer Assistenzrolle heraus echtes digitales Know-how aufbaue – mit konkreten Projekten rund um Microsoft 365, Prozessautomatisierung und moderne Zusammenarbeit.
 
-Ich übersetze zwischen Fachbereich, Geschäftsführung und IT – und nehme Menschen beim digitalen Wandel mit.
+
 
 ## 📂 Projekte
 
