@@ -31,8 +31,7 @@ Willkommen in meinem Portfolio! Hier dokumentiere ich wie, ich aus einer Assiste
 ## 📈 Aktuelle Lernpfade
 
 - Microsoft Learn (laufend) – [Mein Learn-Profil](https://learn.microsoft.com/de-de/users/AnnetteKornmann-7380)
-- Vorbereitung: **AB-900** (M365 Fundamentals)
-- Vorbereitung: **AZ-900** (Cloud Fundamentals)
+- Vorbereitung: **AB-900** (Copilot and Agent Administration Fundamentals)
 - Vorbereitung: **PSM I** (scrum.org)
 - Vertiefung: Power Automate, Change Management, Prozessoptimierung
 
