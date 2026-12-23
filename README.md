@@ -2,9 +2,9 @@
 
 > *"Technische Tiefe kann man dazulernen – aber die menschliche Seite der Transformation nicht. Ich bin die Brücke zwischen Fachbereich, Geschäftsführung und IT: Ich übersetze, motiviere und begleite Menschen durch den digitalen Wandel."*
 
-Willkommen in meinem Portfolio! Hier dokumentiere ich wie, ich aus einer Assistenzrolle heraus echtes digitales Know-how aufbaue – mit konkreten Projekten rund um Microsoft 365, Prozessautomatisierung und moderne Zusammenarbeit.
+Willkommen in meinem Portfolio! Hier dokumentiere ich wie, ich aus einer Assistenzrolle heraus echtes digitales Know-how aufbaue – mit konkreten Projekten und Prototypen rund um Microsoft 365, Prozessautomatisierung und moderne Zusammenarbeit.
 
-
+Mein Fokus: Weniger Reibung, schärferer Fokus – pragmatische Lösungen mit M365, Low-Code und klarem Kopf.
 
 ## 📂 Projekte
 
@@ -25,7 +25,7 @@ Willkommen in meinem Portfolio! Hier dokumentiere ich wie, ich aus einer Assiste
 | **Automatisierung** | Urlaubsantragsprozess mit Absentify, Poolfahrzeug-Buchung mit Power Apps |
 | **Collaboration** | M365, Jira, Confluence, Miro, Trello |
 | **Transformation** | Management-Team zum agilen Arbeiten begleitet |
-| **Executive Support & Operations** | Management-Sparring, Entscheidungsunterlagen, Schnittstelle GF/IT, Workshop- & Projekt-Orga |
+| **Executive Support & Operations** | Entlastung der Geschäftsführung auf Augenhöhe, Schnittstelle GF/IT, Priorisierung, Entscheidungsunterlagen, Workshop- & Projekt-Orga |
 
 ## 📈 Aktuelle Lernpfade
 
