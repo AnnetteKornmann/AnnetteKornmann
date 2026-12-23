@@ -25,8 +25,7 @@ Willkommen in meinem Portfolio! Hier dokumentiere ich wie, ich aus einer Assiste
 | **Automatisierung** | Urlaubsantragsprozess mit Absentify, Poolfahrzeug-Buchung mit Power Apps |
 | **Collaboration** | M365, Jira, Confluence, Miro, Trello |
 | **Transformation** | Management-Team zum agilen Arbeiten begleitet |
-| **Design & Kommunikation** | Canva (u. a. LinkedIn-Content, Bildbearbeitung) |
-| **Weiterbildung** | Microsoft Learn, scrum.org |
+| **Executive Support & Operations** | Management-Sparring, Entscheidungsunterlagen, Schnittstelle GF/IT, Workshop- & Projekt-Orga |
 
 ## 📈 Aktuelle Lernpfade
 
