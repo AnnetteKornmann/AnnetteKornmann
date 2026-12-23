@@ -2,7 +2,7 @@
 
 > *"Technische Tiefe kann man dazulernen – aber die menschliche Seite der Transformation nicht. Ich bin die Brücke zwischen Fachbereich, Geschäftsführung und IT: Ich übersetze, motiviere und begleite Menschen durch den digitalen Wandel."*
 
-Willkommen in meinem Portfolio! Hier dokumentiere ich wie ich aus einer Assistenzrolle heraus echtes digitales Know-how aufbaue – mit konkreten Projekten rund um Microsoft 365, Prozessautomatisierung und moderne Zusammenarbeit.
+Willkommen in meinem Portfolio! Hier dokumentiere ich wie, ich aus einer Assistenzrolle heraus echtes digitales Know-how aufbaue – mit konkreten Projekten rund um Microsoft 365, Prozessautomatisierung und moderne Zusammenarbeit.
 
 
 
