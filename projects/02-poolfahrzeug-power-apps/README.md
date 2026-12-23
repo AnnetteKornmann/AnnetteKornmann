@@ -42,6 +42,8 @@ flowchart LR
 - **Einfach gewinnt:** Die App wird genutzt, weil sie mit drei Klicks funktioniert
 - **Datenpflege zählt:** Eine saubere, zentrale Datenbasis (SharePoint) ist das Fundament jeder weiteren Automatisierung
 
+## Status
 
+-**Prototyp / PoC (Fachlogik steht)** 
 
 
